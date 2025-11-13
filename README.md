@@ -1,7 +1,7 @@
-# Hi, I'm Shavini!
+# Hello, I'm Shavini!
 
 **Computer Science Graduate** from Swansea University  
-**Aspiring Data Analyst / Data Scientist**  
+Aspiring Data Analyst / Data Scientist
 
 ---
 
@@ -14,18 +14,18 @@ MySQL, PowerPoint, Visual Studio, Eclipse, CorelDRAW, Simulink, XAMPP, GitHub, a
 
 ---
 
-### 📁 Featured Projects
+### 📁 Featured Projects:
 
-#### 🗂️ [SQL Data Analysis Portfolio Project 1](https://github.com/yourusername/SQL-Portfolio-Project)
+#### [SQL Data Analysis Portfolio Project 1](https://github.com/Shav01/sql_retail_sales_p1)
 Analysed a real-world dataset using SQL queries to uncover patterns and insights.  
 *Focus: data cleaning, aggregation, and reporting.*
 
-#### 🤖 [Cleaner Robot Simulation (Matlab & Simulink)](https://github.com/yourusername/Cleaner-Robot)
+#### [Cleaner Robot Simulation (Matlab & Simulink)]()
 FSM-based robotic design interpreting user requirements from textual specifications.
 
 ---
 
-### 🌱 Currently Working On 
+### 🌱 Currently Working On:
 - Python for Data Analysis (GenPy Course)
 - SQL Data Analysis Portfolio Projects 
 
